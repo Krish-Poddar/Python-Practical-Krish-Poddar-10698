@@ -1,0 +1,5 @@
+Total lines: 20
+Total words: 240
+Total characters: 1177
+Severity counts: {'INFO': 7, 'WARNING': 7, 'ERROR': 6}
+Top 5 frequent words: [('12', 22), ('19', 22), ('09', 21), ('00', 21), ('2026', 20)]

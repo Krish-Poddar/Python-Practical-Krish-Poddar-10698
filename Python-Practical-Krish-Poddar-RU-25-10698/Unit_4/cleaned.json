@@ -1,0 +1,58 @@
+[
+  {
+    "ID": 3,
+    "Name": "Student3",
+    "Branch": "CSE",
+    "Score": 60,
+    "Status": "Pass"
+  },
+  {
+    "ID": 4,
+    "Name": "Student4",
+    "Branch": "AI",
+    "Score": 65,
+    "Status": "Pass"
+  },
+  {
+    "ID": 5,
+    "Name": "Student5",
+    "Branch": "CSE",
+    "Score": 70,
+    "Status": "Pass"
+  },
+  {
+    "ID": 6,
+    "Name": "Student6",
+    "Branch": "AI",
+    "Score": 75,
+    "Status": "Pass"
+  },
+  {
+    "ID": 7,
+    "Name": "Student7",
+    "Branch": "CSE",
+    "Score": 80,
+    "Status": "Pass"
+  },
+  {
+    "ID": 8,
+    "Name": "Student8",
+    "Branch": "AI",
+    "Score": 85,
+    "Status": "Pass"
+  },
+  {
+    "ID": 9,
+    "Name": "Student9",
+    "Branch": "CSE",
+    "Score": 90,
+    "Status": "Pass"
+  },
+  {
+    "ID": 10,
+    "Name": "Student10",
+    "Branch": "AI",
+    "Score": 95,
+    "Status": "Pass"
+  }
+]
